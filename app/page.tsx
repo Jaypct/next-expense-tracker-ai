@@ -1,7 +1,3 @@
-import React from "react";
-
-const HomePage = () => {
-  return <div>HomePage</div>;
-};
-
-export default HomePage;
+export default function HomePage() {
+  return <div>Hi</div>;
+}
